@@ -3,7 +3,7 @@
 
 Основа: ШІ переклад з англійської на українську мову за допомогою gemini 3.5/3.1 flash
 - achievement_reward_locale : ручний переклад
-- broadcast_text_locale : прогнано двічі через ШІ (перший раз переклад, другмй раз в режимі редактора)
+- broadcast_text_locale : прогнано двічі через ШІ (перший раз переклад, другий раз в режимі редактора)
 - gossip_menu_option_locale
 - page_text_locale
 - quest_greeting_locale
